@@ -1,0 +1,26 @@
+article {
+    border: 1px solid rgb(0, 0, 0);
+    margin: 10px;
+    padding: 10px;
+    background-color:#14784b;
+
+}
+
+
+
+.song-card{
+    margin: 10px 0 0 0;
+    background-color:#14784b;
+    border-radius: 20px; 
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px 15px 30px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1); 
+    overflow: hidden;
+    transition: all 0.25s ease;
+    cursor: pointer;
+}
+.song-card:hover {
+    transform: translateY(-5px);
+}
